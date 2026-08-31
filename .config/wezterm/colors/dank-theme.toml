@@ -1,13 +1,13 @@
 [colors]
-background = '#181115'
-foreground = '#eedfe3'
+background = '#1e1e2e'
+foreground = '#cdd6f4'
 
-cursor_bg = '#fcb0d5'
-cursor_fg = '#181115'
-cursor_border = '#fcb0d5'
+cursor_bg = '#b4befe'
+cursor_fg = '#1e1e2e'
+cursor_border = '#b4befe'
 
-selection_bg = '#6c3353'
-selection_fg = '#eedfe3'
+selection_bg = '#3f4481'
+selection_fg = '#cdd6f4'
 
-ansi = ['#181115', '#ff727a', '#9ffc7e', '#ffe172', '#ef98c2', '#743453', '#fcb0d5', '#ffeff7']
-brights = ['#a3979d', '#ff9fa4', '#bdffa5', '#ffeba5', '#ffbddd', '#ffc9e3', '#ffdced', '#fff8fb']
+ansi = ['#181825', '#ff7296', '#7ffe94', '#ffd772', '#9ca8f1', '#363f75', '#b4befe', '#eff1ff']
+brights = ['#989aa5', '#ff9fb7', '#a5ffb4', '#ffe6a5', '#bfc8ff', '#cad2ff', '#dde2ff', '#f8f9ff']
