@@ -13,10 +13,10 @@ workspaces:
           - command: opencode
             focus: true
       - label: Shell
-        panes:
-          - split: down
-            ratio: 0.5
-            command: kew 
+        # panes:
+        #   - split: down
+        #     ratio: 0.5
+        #     command: kew
 
   - name: Monitor
     root: ~
