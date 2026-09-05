@@ -46,12 +46,12 @@ input {
     focus-follows-mouse max-scroll-amount="0%"
 }
 
-blur {
-    passes 8
-    offset 8.0
-    noise 0.004
-    saturation 1.4
-}
+//blur {
+//    passes 8
+//    offset 8.0
+//    noise 0.004
+//    saturation 1.4
+//}
 
 overview {
     zoom 0.5
@@ -576,3 +576,4 @@ include "dms/wpblur.kdl"
 include "dms/layout.kdl"
 include "dms/colors.kdl"
 include "dms-theme-sync.kdl"
+include "dms/input.kdl"

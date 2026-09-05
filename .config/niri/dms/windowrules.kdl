@@ -1,2 +1,20 @@
 // DMS Window Rules - Managed by DankMaterialShell
 // Do not edit manually - changes may be overwritten
+
+// @id=dms-floating-windows @name=DMS Floating Windows
+window-rule {
+    match app-id="^com.danklinux.dms$"
+    open-floating true
+}
+
+// @id=wr_1788468565600087151 @name=kitty
+window-rule {
+    match app-id="^kitty$"
+    opacity 0.80
+    background-effect {
+        blur true
+        xray true
+        noise 0.05
+        saturation 1
+    }
+}

@@ -42,6 +42,11 @@ return {
     dependencies = { "nvim-tree/nvim-web-devicons" },
     opts = {},
   },
+  -- Treesitter context-aware commentstring (needed for JSX/TSX/HTML)
+  {
+    "JoosepAlviste/nvim-ts-context-commentstring",
+    opts = { enable_autocmd = false },
+  },
   -- Quick commenting
   {
     "numToStr/Comment.nvim",
@@ -50,7 +55,9 @@ return {
       { "gc", mode = { "n", "v" }, desc = "Toggle comment" },
     },
     config = function()
-      require("Comment").setup()
+      require("Comment").setup {
+        pre_hook = require("ts_context_commentstring.integrations.comment_nvim").create_pre_hook(),
+      }
     end,
   },
   -- Which-key labels (loaded after NvChad which-key)
@@ -73,7 +80,7 @@ return {
       }
     end,
   },
-  -- Snacks (keep existing)
+  -- Snacks: enable UI integration + wire vim.ui.input/select
   {
     "folke/snacks.nvim",
     priority = 1000,
@@ -82,7 +89,14 @@ return {
       input = { enabled = true },
       picker = { enabled = true },
       terminal = { enabled = true },
+      notifier = { enabled = true },
     },
+    config = function(_, opts)
+      require("snacks").setup(opts)
+      -- Use Snacks as the native UI handler for input/select
+      vim.ui.input = require("snacks").input.input
+      vim.ui.select = require("snacks").picker.select
+    end,
   },
   -- OpenCode (keep existing)
   {
