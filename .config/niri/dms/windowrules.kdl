@@ -6,15 +6,3 @@ window-rule {
     match app-id="^com.danklinux.dms$"
     open-floating true
 }
-
-// @id=wr_1788468565600087151 @name=kitty
-window-rule {
-    match app-id="^kitty$"
-    opacity 0.80
-    background-effect {
-        blur true
-        xray true
-        noise 0.05
-        saturation 1
-    }
-}

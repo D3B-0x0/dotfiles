@@ -10,7 +10,7 @@ binds {
     Mod+Space { spawn "dms" "ipc" "call" "spotlight" "toggle"; }
     Mod+V { spawn "dms" "ipc" "call" "clipboard" "toggle"; }
     Mod+X { spawn "dms" "ipc" "call" "powermenu" "toggle"; }
-    Mod+Y { spawn "dms" "ipc" "call" "dankdash" "wallpaper"; }
+    Mod+Y { spawn "dms" "ipc" "call" "wallpaperCarousel" "toggle"; }
     Super+Alt+L { spawn "dms" "ipc" "call" "lock" "lock"; }
     XF86AudioLowerVolume allow-when-locked=true { spawn "dms" "ipc" "call" "audio" "decrement" "5"; }
     XF86AudioMicMute allow-when-locked=true { spawn "dms" "ipc" "call" "audio" "micmute"; }
