@@ -36,4 +36,4 @@ workspaces:
     tabs:
       - label: VPS
         panes:
-          - command: ssh -4 vps
+          - command: ssh vps
