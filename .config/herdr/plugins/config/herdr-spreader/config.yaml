@@ -10,7 +10,7 @@ workspaces:
             ratio: 0.7
       - label: Agent
         panes:
-          - command: opencode
+          - command: opencode2
             focus: true
       - label: Shell
         # panes:
