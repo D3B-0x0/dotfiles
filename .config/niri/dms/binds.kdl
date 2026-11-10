@@ -41,7 +41,7 @@ binds {
     Mod+Ctrl+Escape { spawn "missioncenter"; }
     Mod+Ctrl+V { spawn "pavucontrol"; }
     Mod+Ctrl+W { spawn "helium" "--incognito"; }
-    Mod+E { spawn "nautilus" "-w"; }
+    Mod+E { spawn "dfiles"; }
     Mod+P { spawn "zathura"; }
     Mod+Shift+C { spawn "hyprpicker" "-a"; }
     Mod+Shift+L { spawn-sh "systemctl suspend"; }
