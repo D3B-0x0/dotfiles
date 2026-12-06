@@ -35,6 +35,7 @@ binds {
     Mod+Comma { consume-window-into-column; }
     Mod+Shift+T { toggle-column-tabbed-display; }
     Mod+A { spawn-sh "/home/ghost/.local/bin/herdr-app"; }
+    Mod+Alt+C { spawn "codium"; }
     Mod+Alt+E { spawn "thunar"; }
     Mod+Alt+O { spawn "obsidian"; }
     Mod+Alt+S { spawn "onlyoffice"; }
