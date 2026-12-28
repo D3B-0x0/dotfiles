@@ -1,23 +1,22 @@
 [General]
 ColorScheme=DankMatugenDark
-ColorSchemeHash=625c32ae46f33771aca7694ab0deae5a44bbf41c
 LastUsedCustomAccentColor=184,117,220
 TerminalApplication=kitty -1
 XftAntialias=true
 XftHintStyle=hintslight
 XftSubPixel=none
-fixed=Inter,12,-1,5,50,0,0,0,0,0
-font=Lexend,11,-1,5,50,0,0,0,0,0
-menuFont=Lexend,11,-1,5,50,0,0,0,0,0
-smallestReadableFont=Lexend,11,-1,5,50,0,0,0,0,0
-toolBarFont=Lexend,11,-1,5,50,0,0,0,0,0
+fixed=Inter,12,-1,5,57,0,0,0,0,0
+font=Lexend,11,-1,5,57,0,0,0,0,0
+menuFont=Lexend,11,-1,5,57,0,0,0,0,0
+smallestReadableFont=Lexend,9,-1,5,57,0,0,0,0,0
+toolBarFont=Lexend,11,-1,5,57,0,0,0,0,0
 
 [Icons]
 Theme=Conflux
 
 [KDE]
 LookAndFeelPackage=com.github.vinceliuice.Layan
-widgetStyle=qt6ct-style
+widgetStyle=kvantum
 
 [KFileDialog Settings]
 Allow Expansion=false
@@ -39,14 +38,6 @@ View Style=Simple
 [Sounds]
 Theme=freedesktop
 
-[WM]
-activeBackground=54,56,62
-activeBlend=59,62,68
-activeFont=Google Sans Flex,10,-1,5,500,0,0,0,0,0,0,0,0,0,0,1,Medium
-activeForeground=221,221,221
-inactiveBackground=62,65,71
-inactiveBlend=67,71,77
-inactiveForeground=120,120,120
 [ColorEffects:Disabled]
 Color=165,173,203
 ColorAmount=0
@@ -179,3 +170,10 @@ ForegroundNormal=202,211,245
 ForegroundPositive=198,160,246
 ForegroundVisited=198,160,246
 
+[WM]
+activeBackground=30,32,48
+activeBlend=202,211,245
+activeForeground=202,211,245
+inactiveBackground=36,39,58
+inactiveBlend=165,173,203
+inactiveForeground=165,173,203
