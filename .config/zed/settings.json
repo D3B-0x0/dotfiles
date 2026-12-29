@@ -1,0 +1,77 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+{
+  "proxy": "",
+  "terminal": {
+    "toolbar": {
+      "breadcrumbs": false
+    },
+    "font_weight": 550.0,
+    "font_family": "JetBrainsMono Nerd Font",
+    "font_size": 15.0,
+    "working_directory": "current_file_directory"
+  },
+  "cursor_animation": {
+    "enabled": false
+  },
+  "cli_default_open_behavior": "existing_window",
+  "disable_ai": true,
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "button": false,
+    "dock": "left"
+  },
+  "agent": {
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "text_rendering_mode": "platform_default",
+  "markdown_preview": {
+    "font_family": "Lexend"
+  },
+  "buffer_line_height": "comfortable",
+  "icon_theme": {
+    "mode": "system",
+    "light": "Material Icon Theme",
+    "dark": "Material Icon Theme"
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "prettier": {
+    "allowed": true
+  },
+  "ui_font_weight": 400.0,
+  "ui_font_family": "Lexend",
+  "buffer_font_weight": 450.0,
+  "buffer_font_family": "Maple Mono NF CN",
+  "telemetry": {
+    "diagnostics": true,
+    "metrics": false,
+    "anthropic_retention": false
+  },
+  "session": {
+    "trust_all_worktrees": true
+  },
+  "vim_mode": true,
+  "base_keymap": "VSCode",
+  "ui_font_size": 17.0,
+  "buffer_font_size": 16.0,
+  "theme": {
+    "mode": "system",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Macchiato",
+  },
+}

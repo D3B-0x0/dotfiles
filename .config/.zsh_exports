@@ -1,19 +1,22 @@
 export EDITOR="nvim"
 export VISUAL="nvim"
-export TERMINAL="wezterm"
-export BROWSER="helium-browser"
-export SSH_AUTH_SOCK="/home/ghost/.bitwarden-ssh-agent.sock"
+export TERMINAL="kitty"
+export BROWSER="helium"
+# export SSH_AUTH_SOCK="/home/ghost/.bitwarden-ssh-agent.sock"
 
 # Path additions
-export PATH="/home/ghost/.spicetify:$PATH"
 export PATH="$HOME/.local/bin:$PATH"
+export PATH="$HOME/.bun/bin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
+export PATH="$HOME/.opencode/bin:$PATH"
 export PATH="$HOME/.npm-global/bin:$PATH"
+export PATH="$HOME/.deno/bin:$PATH"
 
 # Programming languages
+export CUDA_HOME="/usr/local/cuda"
+export PATH="$CUDA_HOME/bin:$PATH"
 export GOPATH="$HOME/go"
 export PATH="$GOPATH/bin:$PATH"
-export PYTHONPATH="$HOME/.local/lib/python3.11/site-packages:$PYTHONPATH"
 export NODE_PATH="$HOME/.npm-global/lib/node_modules"
 export RUSTUP_HOME="$HOME/.rustup"
 export CARGO_HOME="$HOME/.cargo"
@@ -81,12 +84,6 @@ export LESS_TERMCAP_se=$'\E[0m'        # reset reverse video
 export LESS_TERMCAP_us=$'\E[1;32m'     # begin underline
 export LESS_TERMCAP_ue=$'\E[0m'        # reset underline
 
-# # History settings
-# export HISTSIZE=10000
-# export SAVEHIST=10000
-# export HISTFILE="$HOME/.zsh_history"
-# export HISTORY_IGNORE="(ls|cd|pwd|exit|sudo reboot|history|cd -|cd ..)"
-
 # Application behavior
 export WORDCHARS='*?[]~=&;!#$%^(){}<>'
 export COMPLETION_WAITING_DOTS="true"
@@ -96,3 +93,6 @@ export DISABLE_AUTO_TITLE="true"
 # Security
 export GPG_TTY=$(tty)
 # export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
+
+# Reverse engineering (REA MCP)
+export GHIDRA_INSTALL_DIR="/usr/lib64/ghidra"

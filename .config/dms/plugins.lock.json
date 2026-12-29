@@ -1,0 +1,27 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "calculator": {
+      "repo": "https://github.com/rochacbruno/DankCalculator",
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "8721d2b15303006a670d24ea4f92d50bf601260c"
+    },
+    "dmsThemeSync": {
+      "repo": "https://github.com/arqueon/dms-theme-sync",
+      "commit": "e9445c1146996877fcce0629a875c0c9d616a95e"
+    },
+    "emojiLauncher": {
+      "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
+      "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
+    },
+    "netbirdStatus": {
+      "repo": "https://github.com/Dadangdut33/dms-plugins",
+      "path": "NetbirdStatus",
+      "commit": "63fe6b87c497f1f7c2ea61432716817db1c5c3a4"
+    }
+  }
+}

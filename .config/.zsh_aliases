@@ -1,19 +1,20 @@
 # =============================================================================
-# ENHANCED ZSH ALIASES - TERMINAL WARRIOR EDITION
+# ZSH ALIASES — Fedora 44 Edition
 # =============================================================================
 
 # Basic aliases
 alias v='nvim'
 alias c='clear'
-alias pamcan='pacman'
-alias i='sudo pacman -S'
-alias s='paru -Ss'
-alias u='sudo pacman -Rns'
-alias update='sudo pacman -Syyu'
+alias i='sudo dnf5 install'
+alias s='sudo dnf5 search'
+alias u='sudo dnf5 remove'
+alias update='dnfur'
+alias repolist='dnf5 repolist'
+alias dnfhist='dnf5 history'
 alias open='xdg-open'
-alias immichstart='cd "$(zoxide query imm)" || return; docker compose up -d && echo "✨ Immich started"; cd - >/dev/null'
-alias immichstop='cd "$(zoxide query imm)" || return; docker compose down && echo "👋 Immich stopped"; cd - >/dev/null'
-alias term='wezterm'
+alias immichstart='cd "$(zoxide query imm)" || return; docker compose up -d && echo "Immich started"; cd - >/dev/null'
+alias immichstop='cd "$(zoxide query imm)" || return; docker compose down && echo "Immich stopped"; cd - >/dev/null'
+alias term='kitty'
 alias ..='cd ..'
 alias ...='cd ../..'
 alias mkdir='mkdir -p'
@@ -23,7 +24,6 @@ alias free='free -h'
 # -------------------------------------------
 # Suffix Aliases - Open Files by Extension
 # -------------------------------------------
-# Just type the filename to open it with the associated program
 alias -s json=jless
 alias -s md=bat
 alias -s go='$EDITOR'
@@ -33,7 +33,7 @@ alias -s log=bat
 alias -s py='$EDITOR'
 alias -s js='$EDITOR'
 alias -s ts='$EDITOR'
-alias -s html=open  
+alias -s html=open
 
 
 # =============================================================================
@@ -51,7 +51,6 @@ alias lg='eza -lah --icons=always --git'  # Show git status
 # =============================================================================
 # FD ALIASES (Modern find replacement)
 # =============================================================================
-# alias find='fd'
 alias fdf='fd -t f'
 alias fdd='fd -t d'
 alias fdh='fd -H'
@@ -65,10 +64,10 @@ alias fdr='fd --changed-within'  # Find recently changed files
 # =============================================================================
 alias cat='bat'
 alias man='batman'
-alias htop='btop'  # Even better than htop
-alias df='duf'  # Modern du
+alias htop='btop'
+alias df='duf'
 alias du='dust'
-alias ps='procs'  # Modern ps
+alias ps='procs'
 
 # =============================================================================
 # RIPGREP ALIASES (Advanced text search)
@@ -144,7 +143,6 @@ alias gstc='git stash clear'
 # Remote operations
 alias gra='git remote add'
 alias grr='git remote rm'
-alias grv='git remote -v'
 alias grpo='git remote prune origin'
 alias gpom='git push origin main'
 alias gpod='git push origin develop'
@@ -174,9 +172,9 @@ alias gfp='git push --force-with-lease'  # Safe force push
 # NETWORKING ALIASES
 # =============================================================================
 # Basic networking
-alias ports='netstat -tulanp'
-alias portsl='ss -tuln'  # Modern netstat
-alias ipa='ip -c a'              # Show IP addresses in color  
+alias ports='ss -tulanp'
+alias portsl='ss -tuln'
+alias ipa='ip -c a'              # Show IP addresses in color
 alias ipr='ip route show'        # Show routing table
 alias iplink='ip link show'      # Show network interfaces
 alias ip6='ip -6 addr show'      # Show IPv6 addresses
@@ -191,7 +189,6 @@ alias mtr='mtr --show-ips'
 # Network diagnostics
 alias netstat='ss -tuln'
 alias netconns='ss -tuap'
-alias speedtest='speedtest-cli'
 alias netscan='nmap -sn'
 alias portscan='nmap -sS'
 alias hostscan='nmap -sV'
@@ -199,66 +196,13 @@ alias vulnscan='nmap -sV --script vuln'
 alias webhead='curl -I'
 alias dnsdig='dig +short'
 alias dnslookup='nslookup'
-alias whois='whois -H'
 alias tcpdump='sudo tcpdump -i any'
 
 # Network monitoring
 alias netwatch='watch -n 1 "ss -tuln"'
-alias bandwidth='sudo iftop -i wlan0'
 alias netlisten='ss -lntu'
 alias netestablished='ss -tn state established'
 alias netports='ss -tulpn'
-
-# =============================================================================
-# CYBERSECURITY & PENETRATION TESTING
-# =============================================================================
-# Nmap variants
-alias nmapquick='nmap -T4 -F'
-alias nmapfast='nmap -T5 -n -sS'
-alias nmapudp='nmap -sU'
-alias nmapfull='nmap -T4 -A -v'
-alias nmapstealthsyn='nmap -sS'
-alias nmapstealth='nmap -sF -sX -sN'
-alias nmapxmas='nmap -sX'
-alias nmapfin='nmap -sF'
-alias nmapnull='nmap -sN'
-alias nmapwindow='nmap -sW'
-alias nmapscript='nmap --script'
-
-# Web application testing
-alias dirb='dirb'
-alias gobuster='gobuster dir'
-alias ffuf='ffuf -c'
-alias wfuzz='wfuzz -c'
-alias sqlmap='sqlmap'
-alias burpsuite='java -jar /opt/burpsuite/burpsuite.jar'
-alias zap='owasp-zap'
-alias nikto='nikto'
-
-# Metasploit & exploitation
-alias msfconsole='msfconsole'
-alias msfvenom='msfvenom'
-alias searchsploit='searchsploit'
-alias exploit='searchsploit'
-
-# Hash cracking & crypto
-alias hashcat='hashcat'
-alias john='john'
-alias hydra='hydra'
-alias medusa='medusa'
-alias md5='md5sum'
-alias b64encode='base64'
-alias b64decode='base64 -d'
-
-# Security monitoring
-alias fail2ban='sudo fail2ban-client status'
-alias ufw='sudo ufw'
-alias firewall='sudo ufw status verbose'
-alias iptables='sudo iptables'
-alias audit='sudo aureport'
-alias syslog='sudo tail -f /var/log/syslog'
-alias auth='sudo tail -f /var/log/auth.log'
-alias secure='sudo tail -f /var/log/secure'
 
 # =============================================================================
 # SYSTEM MONITORING & PERFORMANCE
@@ -298,13 +242,13 @@ alias dnet='docker network ls'
 alias dstats='docker stats'
 
 # Docker Compose
-alias dc='docker-compose'
-alias dcup='docker-compose up -d'
-alias dcdown='docker-compose down'
-alias dcrestart='docker-compose restart'
-alias dclogs='docker-compose logs -f'
-alias dcbuild='docker-compose build'
-alias dcpull='docker-compose pull'
+alias dc='docker compose'
+alias dcup='docker compose up -d'
+alias dcdown='docker compose down'
+alias dcrestart='docker compose restart'
+alias dclogs='docker compose logs -f'
+alias dcbuild='docker compose build'
+alias dcpull='docker compose pull'
 
 # =============================================================================
 # DEVELOPMENT TOOLS
@@ -320,9 +264,6 @@ alias mypy='mypy .'
 
 # Node.js
 alias n='node'
-alias npm='npm'
-alias npx='npx'
-alias yarn='yarn'
 alias nls='npm list'
 alias nig='npm install -g'
 alias nis='npm install --save'
@@ -335,10 +276,6 @@ alias nrb='npm run build'
 alias rust='rustc'
 alias cargo='cargo'
 alias go='go'
-alias java='java'
-alias javac='javac'
-alias gcc='gcc'
-alias gpp='g++'
 
 # =============================================================================
 # FILE OPERATIONS & SEARCH
@@ -347,7 +284,6 @@ alias search='fd -H -E .git -E node_modules | rg'
 alias recent='fd -H -t f -d 2 --changed-within 24h'
 alias biggest='fd -H -t f -X du -sh | sort -rh | head -n 10'
 alias backup='rsync -avh --progress'
-alias sync='sync; echo 3 > /proc/sys/vm/drop_caches'
 alias permfix='sudo chmod -R u+rwX'
 alias compress='tar -czf'
 alias decompress='tar -xzf'
@@ -358,45 +294,23 @@ alias decompress='tar -xzf'
 alias h='history | grep'
 alias path='echo $PATH | tr ":" "\n"'
 alias weather='curl wttr.in'
-alias serve='python -m http.server'
+alias serve='python3 -m http.server'
 alias tree='eza --tree'
-alias logs='tail -f /var/log/pacman.log'
-alias trace='traceroute'
 alias safecp='cp -i -v'
 alias safemv='mv -i -v'
-alias paclog='cat /var/log/pacman.log | less'
-alias orphans='pacman -Qdt'
-alias cleanup='sudo pacman -Rns $(pacman -Qdtq)'
 
 # =============================================================================
 # BTRFS OPERATIONS
 # =============================================================================
 alias btrfsbal='sudo btrfs balance start -dusage=50 /'
+alias btrfsbalfull='sudo btrfs balance start -dusage=100 /'
 alias snapdel='sudo btrfs subvolume delete'
 alias btrfsshow='sudo btrfs filesystem show'
 alias btrfsusage='sudo btrfs filesystem usage /'
 alias snaplist='sudo btrfs subvolume list /'
 alias snapcreate='sudo btrfs subvolume snapshot'
-
-# =============================================================================
-# XFS OPERATIONS
-# =============================================================================
-# XFS health check and repair
-alias xfscheck='sudo xfs_repair -n'      # Check filesystem (no changes)
-alias xfsrepair='sudo xfs_repair'        # Repair filesystem
-alias xfsforce='sudo xfs_repair -L'      # Force repair (zeroes log)
-
-# XFS information and stats
-alias xfsinfo='xfs_info'                 # Show XFS filesystem info
-alias xfsstats='cat /proc/fs/xfs/stat'   # XFS statistics
-alias xfsquota='xfs_quota -x'            # XFS quota management
-
-# XFS defragmentation (rarely needed)
-alias xfsdefrag='sudo xfs_fsr'           # Defragment XFS filesystem
-alias xfsdefragfile='sudo xfs_fsr -f'    # Defragment specific file
-
-# XFS growth (if needed)
-alias xfsgrow='sudo xfs_growfs'          # Grow XFS filesystem
+alias btrfsscrape='sudo btrfs scrub start /'
+alias btrfsstats='sudo btrfs device stats /'
 
 # =============================================================================
 # MOUNT/UNMOUNT OPERATIONS
@@ -411,7 +325,7 @@ alias lsblk='lsblk -f | bat -l conf -p'
 # =============================================================================
 alias matrix='cmatrix'
 alias quote='fortune'
-alias clock='tty-clock -c'
+alias clock='tclock clock -S'
 alias todo='nvim ~/.todo.md'
 alias music='mpv --no-video'
 
@@ -479,14 +393,11 @@ gclone() {
     git clone "$1" && cd "$(basename "$1" .git)"
 }
 
-
-
 # Quick HTTP server with directory listing
 httpserver() {
     local port=${1:-8000}
     python3 -m http.server "$port"
 }
-
 
 # Find and kill process by name
 killprocess() {
@@ -533,28 +444,26 @@ encrypt() {
 
     local input="$1"
     local output="${2:-${input##*/}.gpg}"
-    
+
     if [ ! -e "$input" ]; then
         echo "Error: '$input' does not exist"
         return 1
     fi
 
     echo "Encrypting '$input'..."
-    
+
     if [ -d "$input" ]; then
-        # It's a directory - tar and compress it
         tar czf - "$input" | gpg --symmetric --output "$output"
     else
-        # It's a file - compress and encrypt
         gzip -c "$input" | gpg --symmetric --output "$output"
     fi
 
     if [ $? -eq 0 ]; then
-        echo "✓ Successfully encrypted to: $output"
+        echo "Successfully encrypted to: $output"
         echo "  Original: $(command du -h "$input" | cut -f1)"
         echo "  Encrypted: $(command du -h "$output" | cut -f1)"
     else
-        echo "✗ Encryption failed"
+        echo "Encryption failed"
         return 1
     fi
 }
@@ -569,41 +478,37 @@ decrypt() {
 
     local input="$1"
     local output_dir="${2:-.}"
-    
+
     if [ ! -f "$input" ]; then
         echo "Error: '$input' does not exist or is not a file"
         return 1
     fi
 
     echo "Decrypting '$input'..."
-    
-    # Try to decrypt and determine if it's a tar archive or single file
+
     if gpg --decrypt "$input" 2>/dev/null | tar tzf - >/dev/null 2>&1; then
-        # It's a tar archive
         gpg --decrypt "$input" | tar xzf - -C "$output_dir"
         if [ $? -eq 0 ]; then
-            echo "✓ Successfully decrypted and extracted to: $output_dir"
+            echo "Successfully decrypted and extracted to: $output_dir"
         else
-            echo "✗ Decryption or extraction failed"
+            echo "Decryption or extraction failed"
             return 1
         fi
     else
-        # It's a single compressed file - extract the original filename
         local base_name="${input%.gpg}"
         base_name="${base_name%.gz}"
         local output_file="${output_dir}/${base_name##*/}"
-        
+
         gpg --decrypt "$input" | gunzip > "$output_file" 2>/dev/null
-        
+
         if [ $? -eq 0 ]; then
-            echo "✓ Successfully decrypted to: $output_file"
+            echo "Successfully decrypted to: $output_file"
         else
-            # Maybe it wasn't gzipped, try direct decryption
             gpg --decrypt "$input" > "$output_file"
             if [ $? -eq 0 ]; then
-                echo "✓ Successfully decrypted to: $output_file"
+                echo "Successfully decrypted to: $output_file"
             else
-                echo "✗ Decryption failed"
+                echo "Decryption failed"
                 return 1
             fi
         fi
@@ -613,3 +518,8 @@ decrypt() {
 # =============================================================================
 # END OF ALIASES
 # =============================================================================
+
+# VPS remote editing
+alias vmount='vps-mount mount'
+alias vumount='vps-mount umount'
+alias vstatus='vps-mount status'

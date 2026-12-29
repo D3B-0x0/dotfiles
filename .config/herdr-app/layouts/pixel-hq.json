@@ -1,0 +1,218 @@
+{
+  "id": "root",
+  "type": "row",
+  "preview": "layouts/pixel-hq.svg",
+  "theme": "pixel-hq",
+  "toast": "company-toast",
+  "children": [
+    {
+      "id": "sidebar",
+      "type": "column",
+      "children": [
+        {
+          "id": "brand",
+          "type": "block",
+          "content": {
+            "mod": "company-brand"
+          },
+          "size": {
+            "px": 46
+          },
+          "window_drag": true
+        },
+        {
+          "id": "sidebar-lists",
+          "type": "column",
+          "children": [
+            {
+              "id": "spaces",
+              "type": "block",
+              "content": {
+                "mod": "company-spaces"
+              },
+              "size": {
+                "px": 104
+              },
+              "min": 90
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "content": {
+                "mod": "company-agents"
+              },
+              "size": {
+                "weight": 1
+              },
+              "min": 90
+            }
+          ]
+        },
+        {
+          "id": "sidebar-footer",
+          "type": "block",
+          "content": {
+            "mod": "company-brand",
+            "props": {
+              "footer": true
+            }
+          },
+          "size": {
+            "px": 62
+          }
+        }
+      ],
+      "size": {
+        "px": 268
+      },
+      "min": 44,
+      "max": 480,
+      "background": "#181825",
+      "border": {
+        "width": 1,
+        "color": "#313244"
+      },
+      "radius": 0,
+      "resizable": false
+    },
+    {
+      "id": "work",
+      "type": "column",
+      "children": [
+        {
+          "id": "tabs",
+          "type": "block",
+          "content": {
+            "mod": "company-tabs"
+          },
+          "size": {
+            "px": 42
+          },
+          "background": "#181825",
+          "border": {
+            "width": 1,
+            "color": "#313244"
+          },
+          "radius": 0,
+          "window_drag": true
+        },
+        {
+          "id": "work-body",
+          "type": "row",
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "header": {
+                    "content": {
+                      "mod": "company-pane"
+                    },
+                    "reveal": "always",
+                    "height": 40,
+                    "position": "top"
+                  },
+                  "background": "#1e1e2e",
+                  "border": {
+                    "width": 1,
+                    "color": "#313244"
+                  },
+                  "focus": {
+                    "width": 1,
+                    "color": "#89b4fa"
+                  },
+                  "radius": 0,
+                  "gap": 8,
+                  "lone": true
+                }
+              }
+            },
+            {
+              "id": "panel",
+              "type": "column",
+              "children": [
+                {
+                  "id": "panel-body",
+                  "type": "stack",
+                  "children": [
+                    {
+                      "id": "files",
+                      "type": "block",
+                      "content": {
+                        "mod": "files"
+                      }
+                    },
+                    {
+                      "id": "changes",
+                      "type": "block",
+                      "content": {
+                        "mod": "changes"
+                      }
+                    }
+                  ],
+                  "active": "files"
+                }
+              ],
+              "size": {
+                "px": 368
+              },
+              "min": 280,
+              "max": 900,
+              "hidden": true
+            }
+          ],
+          "padding": 8,
+          "gap": 8
+        },
+        {
+          "id": "status",
+          "type": "block",
+          "content": {
+            "mod": "company-status"
+          },
+          "size": {
+            "px": 28
+          },
+          "background": "#181825",
+          "border": {
+            "width": 1,
+            "color": "#313244"
+          },
+          "radius": 0
+        }
+      ],
+      "gap": 8,
+      "resizable": false
+    }
+  ],
+  "background": "#11111b",
+  "padding": 8,
+  "colors": {
+    "accent": "#89b4fa",
+    "chrome": "#181825",
+    "canvas": "#11111b",
+    "background": "#1e1e2e",
+    "surface": "#262637",
+    "raised": "#313244",
+    "border": "#ffffff14",
+    "hover": "#ffffff10",
+    "selected": "#ffffff14"
+  },
+  "terminal_padding": [
+    16,
+    14
+  ],
+  "terminal_opacity": 1,
+  "gap": 8,
+  "divider": {
+    "width": 0,
+    "color": "#00000000"
+  },
+  "titlebar": "none",
+  "traffic_lights": [
+    12,
+    16
+  ]
+}

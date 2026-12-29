@@ -1,0 +1,86 @@
+{
+  "dockerManager": {
+    "enabled": true,
+    "pollingInterval": 11905,
+    "shellPath": "/bin/bash",
+    "groupByCompose": true
+  },
+  "dankKDEConnect": {
+    "enabled": true,
+    "selectedDeviceId": "979b68dda9af47c9b7d66f44ee40f5a3"
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "=",
+    "calcEngine": "default",
+    "persistHistoryOnFile": true
+  },
+  "emojiLauncher": {
+    "enabled": true,
+    "recentEmojis": "😘,😭,🗿,✨,🤓,󰱯,🫂,😍,🙂,💫,🙈,🥵,😡,🤣,→,😂,🍆,😴,💀,😞"
+  },
+  "dmsThemeSync": {
+    "enabled": true,
+    "gtkThemeLight": "adw-gtk3",
+    "gtkThemeDark": "adw-gtk3",
+    "qtPlatformTheme": "preserve",
+    "qtStyle": "auto",
+    "syncFlatpak": false,
+    "qtSyncMode": "auto",
+    "backupEnabled": false,
+    "backupRetention": 5,
+    "syncKvantum": true
+  },
+  "animationRotate": {
+    "enabled": false
+  },
+  "linuxWallpaperEngine": {
+    "enabled": true,
+    "activeType": "scene"
+  },
+  "wallpaperBing": {
+    "enabled": true,
+    "deleteOld": false,
+    "enableDailyRefresh": false
+  },
+  "wallpaperDiscovery": {
+    "enabled": true,
+    "api_wallhavencc": "gMx53Ltk6AMPAPqrclpFq2SiZjOTGeJx",
+    "lastWallpaperUsed": "wallhaven.cc",
+    "api_pexels": "kMwgleWwWe2uMNB50nNrysb2D9md1ql5BP3EeNIhhf4j2SC2Z4SnLt0X",
+    "api_unsplash": "i_5_0d1ekd1c1s-tX83ZhTZqu0HY_JkPbXeWHoqeAPA",
+    "downloadLocation": "~/Pictures/dms-walls"
+  },
+  "materialPlayer": {
+    "enabled": true
+  },
+  "wallpaperCarousel": {
+    "enabled": false,
+    "overlayOpacity": 70,
+    "carouselMode": "standard",
+    "borderWidth": 3,
+    "selectedScale": 108,
+    "itemHeight": 420,
+    "itemWidth": 300,
+    "cornerRadius": 0,
+    "cacheSize": 101
+  },
+  "dankscale": {
+    "enabled": false,
+    "copyField": "dns",
+    "lastAccount": "fedora.tail2ad123.ts.net",
+    "pollSeconds": "30"
+  },
+  "netbirdStatus": {
+    "enabled": true,
+    "lastInstalled": true,
+    "lastRunning": true,
+    "lastIp": "100.69.0.1",
+    "lastFqdn": "fedora.deb.internal",
+    "lastPeerCount": 4,
+    "lastPeerConnected": 4
+  },
+  "mpvpaper": {
+    "enabled": false
+  }
+}

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://img.shields.io/badge/Fedora-44-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
+  <img src="https://img.shields.io/badge/Fedora-45-51A2DA?style=for-the-badge&logo=fedora&logoColor=white" alt="Fedora"/>
   <img src="https://img.shields.io/badge/Niri-DMS-FF6B9D?style=for-the-badge" alt="Niri"/>
   <img src="https://img.shields.io/badge/Zsh-5.9-15C02E?style=for-the-badge&logo=gnu&logoColor=white" alt="Zsh"/>
   <img src="https://img.shields.io/badge/Sync-Script-FFB800?style=for-the-badge" alt="sync.sh"/>
@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>My personal dotfiles</b><br>
-  <sub>Fedora 44 · Niri · DMS Shell · Catppuccin vibes</sub>
+  <sub>Fedora 45 · Niri · Dux Shell · Rosé Pine vibes</sub>
 </p>
 
 ---
@@ -17,7 +17,7 @@
 ## Quick Start
 
 ```bash
-git clone git@github.com:D3B-0x0/dotfiles.git ~/dotfiles
+git clone git@codeberg.org:D3B-0x0/dotfiles.git ~/dotfiles
 cd ~/dotfiles
 ./sync.sh sync
 ```
@@ -37,29 +37,30 @@ cd ~/dotfiles
 ## What's Tracked
 
 <details>
-<summary><b>Directories (31)</b></summary>
+<summary><b>Directories (32)</b></summary>
 
 | | | | |
 |---|---|---|---|
-| `alacritty` | `bat` | `btop` | `cava` |
-| `eza` | `fastfetch` | `fish` | `fontconfig` |
-| `foot` | `fuzzel` | `herdr` | `hypr` |
-| `kde-material-you-colors` | `kitty` | `lazydocker` | `lazygit` |
-| `matugen` | `mpv` | `neofetch` | `niri` |
-| `nvim` | `qt5ct` | `qt6ct` | `tmux` |
-| `wezterm` | `wlogout` | `yazi` | `yt-dlp` |
-| `yt-x` | `zathura` | `zellij` | |
+| `atuin` | `bat` | `btop` | `cava` |
+| `dms/plugins/dmsThemeSync` | `dms/themes` | `environment.d` | `eza` |
+| `fastfetch` | `fish` | `fontconfig` | `fuzzel` |
+| `herdr-app/layouts` | `herdr-app/mods/tmux-prefix` | `herdr-app/themes` | `kde-material-you-colors` |
+| `kitty` | `lazydocker` | `lazygit` | `matugen` |
+| `mpv` | `niri` | `nvim` | `qt5ct` |
+| `qt6ct` | `tmux` | `xdg-desktop-portal` | `yazi` |
+| `yt-dlp` | `yt-x` | `zathura` | `zed` |
 
 </details>
 
 <details>
-<summary><b>Files (9)</b></summary>
+<summary><b>Files (16)</b></summary>
 
-| | | |
-|---|---|---|
-| `background` | `chrome-flags.conf` | `code-flags.conf` |
-| `kdeglobals` | `resetdocker.sh` | `starship.toml` |
-| `.zshrc` | `.zsh_aliases` | `.zsh_exports` |
+| | | | |
+|---|---|---|---|
+| `background` | `chrome-flags.conf` | `code-flags.conf` | `dms/clsettings.json` |
+| `dms/monitors.json` | `dms/plugin_settings.json` | `dms/plugins.lock.json` | `dms/settings.json` |
+| `herdr-app/keys.json` | `herdr-app/settings.json` | `kdeglobals` | `resetdocker.sh` |
+| `starship.toml` | `.zshrc` | `.zsh_aliases` | `.zsh_exports` |
 
 </details>
 
@@ -99,10 +100,10 @@ dnf5 repoquery --userinstalled | sed 's/-[0-9].*//' | sort -u > installer/packag
 
 | | |
 |---|---|
-| **OS** | Fedora 44 Workstation |
-| **Kernel** | 7.1.x |
+| **OS** | Fedora 45 Workstation |
+| **Kernel** | 7.3.x |
 | **Shell** | Zsh 5.9 + Starship |
-| **Compositor** | Niri + DMS Shell |
+| **Compositor** | Niri + Dux Shell (DMS) |
 | **GPU** | NVIDIA (proprietary) |
 | **Disk** | Btrfs + LUKS2 + Snapshots |
 

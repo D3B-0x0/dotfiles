@@ -14,11 +14,9 @@ __pycache__/
 cache/
 state/
 
-# Herdr runtime
-.config/herdr/*.log
-.config/herdr/*.sock
-.config/herdr/.plugins.lock
-.config/herdr/session*.json
+# Herdr GUI runtime state (not config)
+.config/herdr-app/layouts/.state/
+.config/herdr-app/**/*.error
 
 # Local bin (not tracked)
 .local/

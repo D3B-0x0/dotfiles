@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "configurations": [
+    {
+      "id": "auto_5af6115",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@165.015",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": true,
+          "disabled": false,
+          "niri": {
+            "hotCorners": null,
+            "focusAtStartup": false
+          }
+        }
+      }
+    }
+  ]
+}

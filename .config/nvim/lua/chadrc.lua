@@ -1,13 +1,21 @@
 local options = {
 
   base46 = {
-    theme = "catppuccin", -- default theme
+    theme = "rosepine-dawn", -- default theme
     hl_add = {},
     hl_override = {},
     integrations = {},
-    changed_themes = {},
+    -- base46's catppuccin-latte palette has `vibrant_gree` (typo) instead of
+    -- `vibrant_green`; nil color crashes cmp integration. Patch via override.
+    changed_themes = {
+      catppuccin_latte = {
+        base_30 = {
+          vibrant_green = "#179299",
+        },
+      },
+    },
     transparency = false,
-    theme_toggle = { "catppuccin", "rosepine" },
+    theme_toggle = { "rosepine-dawn", "rosepine" },
   },
 
   ui = {
@@ -20,10 +28,10 @@ local options = {
     telescope = { style = "borderless" }, -- borderless / bordered
 
     statusline = {
-      theme = "minimal", -- default/vscode/vscode_colored/minimal
+      theme = "default", -- default/vscode/vscode_colored/minimal
       -- default/round/block/arrow separators work only for default statusline theme
       -- round and block will work for minimal theme only
-      separator_style = "round",
+      separator_style = "arrow",
       order = nil,
       modules = nil,
     },

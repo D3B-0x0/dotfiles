@@ -25,44 +25,51 @@ fail()    { echo -e "${RED}[FAIL]${NC} $1"; }
 
 # --- Sync lists ---
 DIRS_TO_SYNC=(
-    alacritty
     atuin
     bat
     btop
     cava
+    dms/plugins/dmsThemeSync
+    dms/themes
+    environment.d
     eza
     fastfetch
     fish
     fontconfig
-    foot
     fuzzel
-    herdr
-    hypr
+    herdr-app/layouts
+    herdr-app/mods/tmux-prefix
+    herdr-app/themes
     kde-material-you-colors
     kitty
     lazydocker
     lazygit
     matugen
     mpv
-    neofetch
     niri
     nvim
     qt5ct
     qt6ct
     tmux
-    wezterm
-    wlogout
+    xdg-desktop-portal
     yazi
     yt-dlp
     yt-x
     zathura
-    zellij
+    zed
 )
 
 FILES_TO_SYNC=(
     background
     chrome-flags.conf
     code-flags.conf
+    dms/clsettings.json
+    dms/monitors.json
+    dms/plugin_settings.json
+    dms/plugins.lock.json
+    dms/settings.json
+    herdr-app/keys.json
+    herdr-app/settings.json
     kdeglobals
     resetdocker.sh
     starship.toml
@@ -90,6 +97,8 @@ sync_dir() {
 sync_file() {
     local name="$1"
     local src="$SOURCE_DIR/$name"
+    # Dotfiles that live in $HOME (not ~/.config) keep repo layout under .config/
+    case "$name" in .* ) src="$HOME/$name" ;; esac
     local dst="$REPO_DIR/.config/$name"
 
     if [[ ! -e "$src" ]]; then
@@ -148,6 +157,7 @@ show_status() {
 
     for f in "${FILES_TO_SYNC[@]}"; do
         local src="$SOURCE_DIR/$f"
+        case "$f" in .* ) src="$HOME/$f" ;; esac
         local dst="$REPO_DIR/.config/$f"
 
         if [[ ! -e "$src" ]]; then

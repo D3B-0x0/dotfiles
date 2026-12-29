@@ -1,0 +1,101 @@
+{
+  "id": "root",
+  "cloned_from": { "name": "workspace", "version": "0.1.16" },
+  "type": "column",
+  "titlebar": "none",
+  "theme": { "light": "latte", "dark": "macchiato" },
+  "background": "canvas",
+  "padding": [8, 8],
+  "gap": 8,
+  "terminal_padding": [10, 10],
+  "children": [
+    {
+      "id": "tabs",
+      "type": "block",
+      "size": { "px": 40 },
+      "window_drag": true,
+      "content": { "mod": "minimal-bar" }
+    },
+    {
+      "id": "main",
+      "type": "block",
+      "content": {
+        "tab": "active",
+        "pane": {
+          "header": {
+            "content": { "mod": "minimal-pane" },
+            "height": 40,
+            "position": "top"
+          },
+          "background": "surface",
+          "border": { "width": 1, "color": "border" },
+          "focus": { "width": 1, "color": "accent" },
+          "radius": 14,
+          "gap": 8,
+          "lone": true
+        }
+      }
+    },
+    {
+      "id": "sidebar",
+      "type": "column",
+      "hidden": true,
+      "size": { "px": 268 },
+      "min": 44,
+      "max": 480,
+      "background": "chrome",
+      "resizable": true,
+      "children": [
+        {
+          "id": "spaces",
+          "type": "block",
+          "content": { "mod": "mat-spaces" },
+          "size": { "weight": 1 },
+          "min": 90
+        },
+        {
+          "id": "agents",
+          "type": "block",
+          "content": { "mod": "mat-agents" },
+          "size": { "weight": 1 },
+          "min": 90
+        }
+      ]
+    },
+    {
+      "id": "panel",
+      "type": "column",
+      "hidden": true,
+      "size": { "px": 368 },
+      "min": 280,
+      "max": 900,
+      "children": [
+        {
+          "id": "panel-body",
+          "type": "stack",
+          "children": [
+            {
+              "id": "files",
+              "type": "block",
+              "content": { "mod": "mat-files" }
+            },
+            {
+              "id": "changes",
+              "type": "block",
+              "content": { "mod": "mat-changes" }
+            }
+          ],
+          "active": "files"
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "type": "block",
+      "hidden": true,
+      "size": { "px": 28 },
+      "content": { "mod": "glyph-status" }
+    }
+  ],
+  "terminal_menu": "mat-menu"
+}
