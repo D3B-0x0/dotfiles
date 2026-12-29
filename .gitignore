@@ -18,6 +18,9 @@ state/
 .config/herdr-app/layouts/.state/
 .config/herdr-app/**/*.error
 
+# Nested git repo inside DMS plugin (own .git, not dotfiles content)
+.config/dms/plugins/dmsThemeSync/.git/
+
 # Local bin (not tracked)
 .local/
 
